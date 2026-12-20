@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #000000, #3f3f41);
+    color: rgb(219, 192, 192);
+    text-align: center;
+}
+
+h1 {
+    font-family: cursive;
+    font-size: 3rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 8px rgba(117, 112, 112, 0.4);
+}
+
+#levelLabel {
+    font-size: 1.2rem;
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+#bottles {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+button {
+    font-style: italic;
+    padding: 12px 28px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff6b6b;
+    color: white;
+    cursor: pointer;
+    margin: 10px;
+    transition: transform 0.15s, background-color 0.15s;
+}
+
+button:hover {
+    background-color: #ff8787;
+    transform: translateY(-2px);
+}
+
+#message {
+    margin-top: 20px;
+    font-size: 1.3rem;
+    min-height: 30px;
+}
+
+.bottle {
+    width: 55px;
+    height: 140px;
+    border: 4px solid white;
+    border-radius: 15px 15px 30px 30px;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.2s;
+    background-color: var(--bottle-color);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.bottle::before {
+    content: "";
+    position: absolute;
+    top: -16px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 18px;
+    height: 18px;
+    background-color: white;
+    border-radius: 4px 4px 0 0;
+}
+
+.bottle:hover {
+    transform: scale(1.08) translateY(-4px);
+}
